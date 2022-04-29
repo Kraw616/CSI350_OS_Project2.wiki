@@ -1,0 +1,24 @@
+# Welcome to the CSI350 Operating Systems Project #2 wiki!
+Author: Jacob Krawitz
+
+## Summary:
+
+
+
+Scenarios:
+
+1. 
+2. 
+3. 
+4. 
+
+Algorithms:
+
+1. 
+2.
+
+
+## Links:
+- [Scheduling Methodologies](https://github.com/Kraw616/CSI350_OS_Project1/wiki/Scheduling-Methodologies)
+- [Overall Simulator Explanation](https://github.com/Kraw616/CSI350_OS_Project1/wiki/Overall-Simulator-Explanation)
+- [Results](https://github.com/Kraw616/CSI350_OS_Project1/wiki/Results)
