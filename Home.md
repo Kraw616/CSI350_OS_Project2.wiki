@@ -19,6 +19,6 @@ Algorithms:
 
 
 ## Links:
-- [Memory Management Strategies](https://github.com/Kraw616/CSI350_OS_Project1/wiki/Scheduling-Methodologies)
-- [Overall Simulator Explanation](https://github.com/Kraw616/CSI350_OS_Project1/wiki/Overall-Simulator-Explanation)
-- [Results](https://github.com/Kraw616/CSI350_OS_Project1/wiki/Results)
+- [Memory Management Strategies](https://github.com/Kraw616/CSI350_OS_Project2/wiki/Memory-Management-Strategies)
+- [Overall Simulator Explanation](https://github.com/Kraw616/CSI350_OS_Project2/wiki/Overall-Simulator-Explanation)
+- [Results](https://github.com/Kraw616/CSI350_OS_Project2/wiki/Results)
