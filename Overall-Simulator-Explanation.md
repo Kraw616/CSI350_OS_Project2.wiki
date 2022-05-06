@@ -27,7 +27,7 @@ The main functionality presented is as follows:
 
 ## Code Organization
 
-The program is split into 2 .h files and 5 .cpp files:
+The program is split into 2 .h files and 7 .cpp files:
 
 - processes.h
 
