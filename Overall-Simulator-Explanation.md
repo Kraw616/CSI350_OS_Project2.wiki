@@ -23,7 +23,7 @@ The main functionality presented is as follows:
   - Memory requirement for each process 
   - Service time for each process
   - The ID of each process
-
+- Outputs the total amount of simulated cycles the system took to complete the scenario/implementation
 
 ## Code Organization
 
@@ -101,10 +101,11 @@ As mentioned previously, self-managed memory/chunks of memory was represented by
 
 ## Diagrams
 
-Fig 1. Visual representation of code separation/organization of files.
+![Flow diagram (2)](https://user-images.githubusercontent.com/90266389/167236656-e7e73ea9-7d24-4132-9ac1-c712e6611948.png)
 
-Fig 2. Visual example of FF memory scheduling. 
+Fig 1. Visual representation of code separation/organization as well as general flow of the program. 
 
-Fig 3. Visual example of BF memory scheduling. 
+The main method starts the program, and the first step that occurs is prompting the user for a seed value, and creating/seeding the random processes and creating the processors. Also called from the main method is the creation of the memory vectors, with sizes depending on the scenario (10mB 2, 5mB 3, 1mB 4). Finally in the main method, a copy of the process queue and memory is created to be passed into each scenario/implementation's method. Each scenario is run, with first the FF implementation followed by the BF implementation one after another. For each scenario/implementation, process information is output, along with how many processes failed due to not being able to be allocated (requirement > size of memory) and the amount of total simulated cycles elapsed. 
+
 
  
